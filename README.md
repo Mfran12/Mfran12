@@ -1,8 +1,5 @@
 ## Hi there 👋 my name is Miguel
-
-<!-->
 **Mfran12/Mfran12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 - 🔭 I’m currently working on my degree on cybersecurity 
 - 🌱 I’m currently learning ...starting the basic of coding and the understanding the importance of it
 - 👯 I’m looking to collaborate on ...
